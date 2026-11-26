@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Beauty Express · Belleza a domicilio",
+  "short_name": "Beauty Express",
+  "description": "Demo de reservas de belleza a domicilio en Cedritos y Colina Campestre, Bogotá.",
+  "lang": "es-CO",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#321927",
+  "background_color": "#fbf6ef",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"icon-maskable.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
